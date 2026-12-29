@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Allura&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Amatic+SC:wght@400;700&family=Bad+Script&family=Bebas+Neue&family=Calligraffitti&family=Covered+By+Your+Grace&family=Dancing+Script&family=EB+Garamond&family=Great+Vibes&family=Handlee&family=Inconsolata&family=Julius+Sans+One&family=Limelight&family=Lobster+Two&family=Major+Mono+Display&family=PT+Sans+Narrow&family=PT+Serif&family=Passions+Conflict&family=Patrick+Hand&family=Playfair+Display&family=Pompiere&family=Rancho&family=Roboto+Condensed:wght@300&family=Sacramento&family=Satisfy&family=Sofia+Sans+Extra+Condensed:wght@100&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Amatic+SC:wght@400;700&family=Bad+Script&family=Bebas+Neue&family=Covered+By+Your+Grace&family=EB+Garamond&family=Great+Vibes&family=Handlee&family=Inconsolata&family=Julius+Sans+One&family=Lobster+Two&family=Major+Mono+Display&family=PT+Sans+Narrow&family=PT+Serif&family=Passions+Conflict&family=Patrick+Hand&family=Playfair+Display&family=Pompiere&family=Rancho&family=Roboto+Condensed:wght@300&family=Sacramento&family=Satisfy&family=Sofia+Sans+Extra+Condensed:wght@100&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Bad+Script&family=Bebas+Neue&family=Covered+By+Your+Grace&family=EB+Garamond&family=Great+Vibes&family=Handlee&family=Inconsolata&family=Julius+Sans+One&family=Lobster+Two&family=Major+Mono+Display&family=PT+Sans+Narrow&family=PT+Serif&family=Passions+Conflict&family=Patrick+Hand&family=Playfair+Display&family=Pompiere&family=Rancho&family=Roboto+Condensed:wght@300&family=Sacramento&family=Satisfy&family=Sofia+Sans+Extra+Condensed:wght@100&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Amatic+SC:wght@400;700&family=Bad+Script&family=Bebas+Neue&family=Covered+By+Your+Grace&family=EB+Garamond&family=Great+Vibes&family=Handlee&family=Inconsolata&family=Julius+Sans+One&family=Lobster+Two&family=Major+Mono+Display&family=PT+Sans+Narrow&family=PT+Serif&family=Passions+Conflict&family=Patrick+Hand&family=Playfair+Display&family=Pompiere&family=Rancho&family=Roboto+Condensed:wght@300&family=Sacramento&family=Satisfy&family=Sofia+Sans+Extra+Condensed:wght@100&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+  <title>Agenda la Fecha</title>
+</head>
+
+<body>
+  
+ 
+ <article class="tarjeta">
+    <div class="hero">
+      <!-- Cambia src por tu foto -->
+       <img class="portada" src="./imagenes/portada.jpg" alt="">
+    
+    </div>
+
+    <div class="cuerpo">
+      <p class="eyebrow">Save the Date</p>
+      <h1> Julieta </h1>
+      <br>
+      <p class="sub">Raspa los tres círculos para descubrir la fecha</p>
+
+      <div class="circulos">
+        <div class="raspa-item">
+          <div class="circulo">
+            <div class="dato">
+              <strong>14</strong>
+              <span>Sáb</span>
+            </div>
+            <canvas data-index="0"></canvas>
+          </div>
+          <span class="etiqueta">Día</span>
+        </div>
+
+        <div class="raspa-item">
+          <div class="circulo">
+            <div class="dato">
+              <strong>NOV</strong>
+              <span>11</span>
+            </div>
+            <canvas data-index="1"></canvas>
+          </div>
+          <span class="etiqueta">Mes</span>
+        </div>
+
+        <div class="raspa-item">
+          <div class="circulo">
+            <div class="dato">
+              <strong>2027</strong>
+              <span>Año</span>
+            </div>
+            <canvas data-index="2"></canvas>
+          </div>
+          <span class="etiqueta">Año</span>
+        </div>
+      </div>
+
+      <div class="mensaje-final" id="mensajeFinal">
+        <p>¡Reserva este día para celebrar conmigo!</p>
+        <small> PRÓXIMAMENTE MÁS DETALLES</small>
+      </div>
+    </div>
+  </article>
+
+  <button type="button" class="reset" id="btnReset">Reiniciar círculos</button>
+
+
+
+
+  <script src="//cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-OERcA2EqjJCMA+/3y+gxIOqMEjwtxJY7qPCqsdltbNJuaOe923+mo//f6V8Qbsw3"
+    crossorigin="anonym-ous"></script>
+  <script src="./main.js"></script>
+
+
+<script>
+    const canvases = Array.from(document.querySelectorAll(".circulo canvas"));
+    const mensajeFinal = document.getElementById("mensajeFinal");
+    const btnReset = document.getElementById("btnReset");
+    const estados = canvases.map(() => false);
+
+    function prepararCanvas(canvas, index) {
+      const ctx = canvas.getContext("2d");
+      const rect = canvas.parentElement.getBoundingClientRect();
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+      canvas.width = Math.round(rect.width * dpr);
+      canvas.height = Math.round(rect.height * dpr);
+
+      ctx.globalCompositeOperation = "source-over";
+      canvas.classList.remove("revelado");
+      estados[index] = false;
+
+      // 1. Base metálica plateada
+      const grad = ctx.createLinearGradient(0, 0, canvas.width, canvas.height);
+      grad.addColorStop(0.0, "#7c828c");
+      grad.addColorStop(0.26, "#cfd4dc");
+      grad.addColorStop(0.48, "#ffffff");
+      grad.addColorStop(0.56, "#e8ecf2");
+      grad.addColorStop(0.82, "#9aa0aa");
+      grad.addColorStop(1.0, "#6c727c");
+      ctx.fillStyle = grad;
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+      // 2. Grano / textura de glitter plateado
+      const totalPuntos = Math.floor((canvas.width * canvas.height) / (26 * dpr));
+      for (let i = 0; i < totalPuntos; i++) {
+        const x = Math.random() * canvas.width;
+        const y = Math.random() * canvas.height;
+        const size = (Math.random() * 1.6 + 0.5) * dpr;
+        const claro = Math.random() > 0.35;
+
+        ctx.fillStyle = claro
+          ? `rgba(255, 255, 255, ${(Math.random() * 0.65 + 0.25).toFixed(2)})`
+          : `rgba(75, 80, 90, ${(Math.random() * 0.32 + 0.1).toFixed(2)})`;
+
+        ctx.fillRect(x, y, size, size);
+      }
+
+      // 3. Chispitas / destellos más notorios
+      for (let i = 0; i < 18; i++) {
+        const x = Math.random() * canvas.width;
+        const y = Math.random() * canvas.height;
+        const r = (Math.random() * 2.2 + 1.1) * dpr;
+
+        ctx.save();
+        ctx.translate(x, y);
+        ctx.rotate(Math.random() * Math.PI);
+        ctx.fillStyle = "rgba(255, 255, 255, 0.9)";
+        ctx.fillRect(-r, -0.45 * dpr, r * 2, 0.9 * dpr);
+        ctx.fillRect(-0.45 * dpr, -r, 0.9 * dpr, r * 2);
+        ctx.restore();
+      }
+
+      // 4. Corazón central sobre el glitter
+      ctx.save();
+      ctx.shadowColor = "rgba(55, 60, 70, 0.45)";
+      ctx.shadowBlur = 7 * dpr;
+      ctx.fillStyle = "rgba(255, 255, 255, 0.96)";
+      ctx.font = `${Math.round(18 * dpr)}px system-ui, -apple-system, sans-serif`;
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillText("♥", canvas.width / 2, canvas.height / 2 + 1 * dpr);
+      ctx.restore();
+
+      return { ctx, dpr };
+    }
+
+    const instancias = canvases.map((canvas, index) => {
+      let info = prepararCanvas(canvas, index);
+      let raspando = false;
+      let pasos = 0;
+
+      function obtenerPunto(e) {
+        const rect = canvas.getBoundingClientRect();
+        const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+        const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+        return {
+          x: ((clientX - rect.left) / rect.width) * canvas.width,
+          y: ((clientY - rect.top) / rect.height) * canvas.height
+        };
+      }
+
+      function chequearRevelado() {
+        const datos = info.ctx.getImageData(0, 0, canvas.width, canvas.height).data;
+        let transparentes = 0;
+        const salto = 8;
+        for (let i = 3; i < datos.length; i += 4 * salto) {
+          if (datos[i] < 128) transparentes++;
+        }
+        const total = Math.ceil(datos.length / (4 * salto));
+        if ((transparentes / total) * 100 >= 48) {
+          estados[index] = true;
+          canvas.classList.add("revelado");
+          if (estados.every(Boolean)) {
+            mensajeFinal.classList.add("visible");
+          }
+        }
+      }
+
+      function raspar(e) {
+        if (!raspando || estados[index]) return;
+        const { x, y } = obtenerPunto(e);
+        info.ctx.globalCompositeOperation = "destination-out";
+        info.ctx.beginPath();
+        info.ctx.arc(x, y, 16 * info.dpr, 0, Math.PI * 2);
+        info.ctx.fill();
+
+        pasos++;
+        if (pasos % 4 === 0) chequearRevelado();
+      }
+
+      canvas.addEventListener("pointerdown", (e) => {
+        raspando = true;
+        raspar(e);
+      });
+      window.addEventListener("pointerup", () => (raspando = false));
+      canvas.addEventListener("pointermove", raspar);
+
+      canvas.addEventListener("touchstart", (e) => {
+        raspando = true;
+        raspar(e);
+      }, { passive: false });
+      window.addEventListener("touchend", () => (raspando = false));
+      canvas.addEventListener("touchmove", (e) => {
+        e.preventDefault();
+        raspar(e);
+      }, { passive: false });
+
+      return {
+        reiniciar() {
+          info = prepararCanvas(canvas, index);
+        }
+      };
+    });
+
+    btnReset.addEventListener("click", () => {
+      mensajeFinal.classList.remove("visible");
+      instancias.forEach((inst) => inst.reiniciar());
+    });
+  </script>
+
+
+</body>
+
+</html>
