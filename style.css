@@ -59,7 +59,7 @@
 
     .eyebrow {
       font-family: system-ui, -apple-system, sans-serif;
-      font-size: 0.75rem;
+      font-size: 0.80rem;
       letter-spacing: 0.24em;
       text-transform: uppercase;
       color: var(--gold-dark);
@@ -67,20 +67,21 @@
       margin-top: 5%;
     }
 
-    h1 {
-      margin: 0 0 6px;
-      font-size: clamp(1.8rem, 6vw, 2.25rem);
+    .juli {
+    text-align: center;
+    font-size: 50px;
       font-weight: normal;
-      letter-spacing: 0.02em;
         font-family: 'Dancing Script', cursive;  
     }
 
     .sub {
-      margin: 0 0 24px;
       font-family: system-ui, -apple-system, sans-serif;
-      font-size: 15px;
-      color: var(--muted);
-       font-family: "Playfair Display", serif;
+      font-size: 0.80rem;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      color: var(--gold-dark);
+      margin: 0 0 4px;
+      margin-top: 3%;
     }
 
     .circulos {
